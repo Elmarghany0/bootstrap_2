@@ -1,0 +1,30 @@
+.text_grad{
+    background: -webkit-linear-gradient(315deg, #1e30f3 0%, #e21e80 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+header{
+    height: 100vh;
+}
+.ahmed{
+    width: 60vw;;
+}
+
+.car{
+    width: fit-content;
+    background-color: rgb(221, 224, 224);
+    height: fit-content;
+    padding: 10px;
+}
+
+.small-crads{
+    width:10rem;
+    height: 3rem;
+    font-size: 1rem;
+    background-color: rgb(206, 204, 201);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
